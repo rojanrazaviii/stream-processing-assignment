@@ -1,0 +1,10 @@
+services:
+  spark:
+    image: jupyter/pyspark-notebook:spark-3.5.0
+    container_name: stream-spark
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "9999:9999"
+    command: sleep infinity
